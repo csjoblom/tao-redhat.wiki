@@ -13,3 +13,5 @@ POST - Report and add a new incident.
 
 Should the API key need to be reset, this can be done in the options page. However by default the button to generate a new API key is hidden. This was on purpose as currently all install of the mobile app will use the same key. Thus any resets to the API key would mean all mobile app users would need an update to connect again.
 
+If you need to reset the API key you will need to unhide the reset button or open an issue here on GitHub so one of the contributors can help.
+
