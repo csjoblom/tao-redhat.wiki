@@ -1,4 +1,7 @@
-Welcome to the tao-redhat wiki! ![red hat](https://raw.githubusercontent.com/csjoblom/tao-redhat/master/assets/logos/applogo240.png)
+![red hat](https://raw.githubusercontent.com/csjoblom/tao-redhat/master/assets/logos/applogo240.png)
+
+***
+Welcome to the tao-redhat wiki!
 
 This project supports real-time issue reporting, in-depth analytics, and information sharing for the Downtown Guides aka ‘red caps’ of Eugene, Oregon. 
 The primary components of this project include: -Marketing site -Back end databases -Mobile app
