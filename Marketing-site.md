@@ -1,0 +1,3 @@
+A marketing site was set up using WordPress. This was chosen because there already was some familiarity with the platform on the part of the red hats. This also allowed for the use of the WordPress API available after version 4.4.
+
+The site employs a modern design, but the them can be changed anytime. Additional content is easily added, and since the data collected is stored in the WordPress database reports can even be shown to the general public.
