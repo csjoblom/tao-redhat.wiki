@@ -1,6 +1,5 @@
-API
+# API:
 
-Need:
 A restful API is in place to communicate with the mobile application as well as provide an expandable way to provide the data to other developers or the community in general.
 
 Authentication:
