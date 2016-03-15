@@ -1,0 +1,12 @@
+API
+
+Need:
+A restful API is in place to communicate with the mobile application as well as provide an expandable way to provide the data to other developers or the community in general.
+
+Authentication:
+An API key is required to connect to the API. This is located inside the Wordpress plugin and should not be shared with anyone outside of the project.
+
+Endpoints:
+All endpoints will use the root domain of the WordPress install. Followed by WP-json and finally the route.
+Example:
+/wp-json/
