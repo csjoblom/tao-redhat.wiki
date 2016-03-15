@@ -8,4 +8,7 @@ An API key is required to connect to the API. This is located inside the Wordpre
 Endpoints:
 All endpoints will use the root domain of the WordPress install. Followed by WP-json and finally the route.
 Example:
-/wp-json/
+/wp-json/wp_red_caps/v1/incident 
+POST - Report and add a new incident.
+
+
