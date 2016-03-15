@@ -6,7 +6,7 @@ Welcome to the tao-redhat wiki!
 This project supports real-time issue reporting, in-depth analytics, and information sharing for the Downtown Guides aka ‘red caps’ of Eugene, Oregon. 
 The primary components of this project include: -Marketing site -Back end databases -Mobile app
 
-Marketing site:
+[Marketing site](https://github.com/csjoblom/tao-redhat/wiki/Marketing-site):
 The public facing website prompt engagement and community awareness by prominently displaying pertinent information about the organization’s role within the community. The site is built on the WordPress platform which is familiar to the organization. The flexible design allows for and expanding to list of news, safety resources, community partners, and plans for the future.
 
 [Databases](https://github.com/csjoblom/tao-redhat/wiki/Database):
