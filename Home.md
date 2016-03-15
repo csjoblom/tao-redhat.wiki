@@ -12,7 +12,7 @@ The public facing website prompt engagement and community awareness by prominent
 [Databases](https://github.com/csjoblom/tao-redhat/wiki/Database):
 The back end MySQL databases provide a secure location for storing reports and their related details. Issues are categorized by type and severity, and include dimensions for date, time, geolocation, reporter, businesses affected, as well as notes, images, and information about whether or not police contact initiated. All of this stored data can be segmented for various analytics and reporting purposes.
 
-WordPress Plugin:
+[WordPress-plugin](https://github.com/csjoblom/tao-redhat/wiki/WordPress-plugin):
 This fully custom PHP and MYSQL plugin provides a [REST API](https://github.com/csjoblom/tao-redhat/wiki/Rest-API) for the app-to-database connection. The specified API endpoints could be expanded to allow for open data sharing in the future. The plugin also adds a reporting page within the manager-level WordPress Dashboard to chart and visualize the data collected from app users in the field.
 
 [Mobile App](https://github.com/csjoblom/tao-redhat/wiki/Mobile-Application):
