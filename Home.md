@@ -15,5 +15,5 @@ The back end MySQL databases provide a secure location for storing reports and t
 WordPress Plugin:
 This fully custom PHP and MYSQL plugin provides a [REST API](https://github.com/csjoblom/tao-redhat/wiki/Rest-API) for the app-to-database connection. The specified API endpoints could be expanded to allow for open data sharing in the future. The plugin also adds a reporting page within the manager-level WordPress Dashboard to chart and visualize the data collected from app users in the field.
 
-Mobile App:
+[Mobile App](https://github.com/csjoblom/tao-redhat/wiki/Mobile-Application):
 This is a realtime data reporting tool for users in the field. Effectively creates real-time reports to inform the database. Captures the most important information quickly on-site. Open for the Red Caps and can be expanded for community use.
